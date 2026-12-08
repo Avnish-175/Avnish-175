@@ -44,14 +44,6 @@ I'm a Computer Science undergraduate interested in building intelligent applicat
 
 ---
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Avnish-175&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Avnish-175&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ### 🤝 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/avnish-kumar-aa658b1ab/)
