@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Avnish Kumar 👋
+# Hi, I'm Avnish👋
 
 ### Computer Science Undergraduate · AI/ML Developer · Software Engineer
 
