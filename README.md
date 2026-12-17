@@ -86,7 +86,7 @@ I build practical software and AI-powered applications, with a focus on **Machin
     </td>
     <td width="50%" valign="top">
       <h3>🎯 What I'm Working Toward</h3>
-      <p>Strengthening my foundations in Java, data structures and algorithms, deep learning, and production-oriented software engineering.</p>
+      <p>Strengthening my foundations in Python, data structures and algorithms, deep learning, and production-oriented software engineering.</p>
     </td>
   </tr>
 </table>
