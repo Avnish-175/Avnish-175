@@ -30,11 +30,11 @@ I build practical software and AI-powered applications, with a focus on **Machin
 
 <div align="center">
 
-**Languages**
+### 💻 Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,sql" alt="Python, Java, JavaScript, HTML, CSS, SQL"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Python, Java, JavaScript, HTML5, CSS3"/>
 
-**AI / Machine Learning**
+### 🤖 AI / Machine Learning
 
 <img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch and OpenCV"/>
 
@@ -42,12 +42,41 @@ I build practical software and AI-powered applications, with a focus on **Machin
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face Transformers"/>
+  <img src="https://img.shields.io/badge/Sentence_Transformers-222222?style=flat&logo=sentence&logoColor=white" alt="Sentence Transformers"/>
+  <img src="https://img.shields.io/badge/NLP-0A7EA4?style=flat" alt="Natural Language Processing"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat" alt="Deep Learning"/>
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/RAG-008B8B?style=flat" alt="Retrieval-Augmented Generation"/>
 </p>
 
-**Backend, Frontend & Tools**
+### ⚙️ Backend, Frontend & Frameworks
 
-<img src="https://skillicons.dev/icons?i=fastapi,react,postgres,mysql,git,github,postman,vscode" alt="FastAPI, React, PostgreSQL, MySQL, Git, GitHub, Postman, VS Code"/>
+<img src="https://skillicons.dev/icons?i=fastapi,react,vite,tailwind,git" alt="FastAPI, React, Vite, Tailwind CSS, Git"/>
+
+<p>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
+  <img src="https://img.shields.io/badge/Alembic-333333?style=flat" alt="Alembic"/>
+  <img src="https://img.shields.io/badge/WebSockets-4B32C3?style=flat" alt="WebSockets"/>
+</p>
+
+### 🗄️ Databases & Vector Search
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" alt="PostgreSQL, MySQL, Redis"/>
+
+<p>
+  <img src="https://img.shields.io/badge/pgvector-336791?style=flat&logo=postgresql&logoColor=white" alt="pgvector"/>
+</p>
+
+### 🛠️ AI Tools & Development
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Git, GitHub, Postman, Visual Studio Code"/>
+
+<p>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Faster--Whisper-333333?style=flat" alt="Faster-Whisper"/>
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
+</p>
 
 </div>
 
